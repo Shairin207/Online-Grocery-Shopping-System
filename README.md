@@ -203,6 +203,4 @@ Developed as a Java programming project to demonstrate the implementation of an 
 * Online Payment Gateway Integration
 * Sales Reports and Analytics
 
----
 
-If you found this project useful, consider giving it a ⭐ on GitHub.
