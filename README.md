@@ -186,7 +186,7 @@ This project helped demonstrate:
 
 ## 👨‍💻 Author
 
-**Tasnim Sharif**
+**Shairin Akter Hashi**
 
 Developed as a Java programming project to demonstrate the implementation of an Online Grocery Shopping System using core Java concepts.
 
